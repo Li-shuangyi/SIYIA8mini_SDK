@@ -1,0 +1,5 @@
+# 相机
+cameraIP : 192.168.144.25           # 相机的 IP 地址
+cameraPort : 37260                  # 相机的端口号
+# RTSP     
+RTSP_URL : rtsp://192.168.144.25:8554/main.264              # RTSP地址 
